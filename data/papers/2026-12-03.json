@@ -1,0 +1,34 @@
+[
+  {
+    "id": "43130603",
+    "title": "Role of transposons in the specialization of",
+    "abstract": "While transposable elements (TEs) are recognized as major drivers of fungal genome structure, evidence of their direct involvement in the interaction with host plants and the environment is only beginning to emerge. Retrotransposons can generate small RNAs (sRNAs) that act through cross-kingdom RNA interference, while giant DNA TEs called",
+    "authors": [
+      "Porquier A",
+      "Simon A",
+      "Vergne J",
+      "Villette J",
+      "Aimé S",
+      "Bourque S",
+      "Chapuis J",
+      "Colas A",
+      "Rouffet J",
+      "Davière A",
+      "Walker AS",
+      "Adrian M",
+      "Poinssot B",
+      "Viaud M"
+    ],
+    "published": "2026-12-01",
+    "journal": "Microbial genomics",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130603/",
+    "score": 15,
+    "summary": {
+      "title_zh": "转座子在真菌基因组结构特化中的作用",
+      "enzyme_type": "摘要未明确涉及特定 RNase III 或 dsRNA 切割核糖核酸酶（如 Class I RNase III、Drosha、Dicer、Mini-III、Rnt1p、Pac1 等）；内容聚焦于真菌转座元件来源的小 RNA 及跨界 RNA 干扰机制。",
+      "mechanism": "逆转录转座子可产生小 RNA（sRNAs），通过跨界 RNA 干扰参与真菌与宿主植物及环境的互作；巨型 DNA 转座元件可能参与基因组结构特化，但摘要未提供具体的底物识别、切割催化或产物释放机制细节。",
+      "engineering": "摘要未涉及蛋白优化、突变设计、底物特异性重编程、结构域融合、可编程 RNA 切割、诊断或生物技术应用。",
+      "key_results": "摘要指出转座元件是真菌基因组结构的主要驱动因素，并初步揭示逆转录转座子来源的小 RNA 可通过跨界 RNA 干扰发挥作用；但未提供具体结构、酶学、突变、底物谱、细胞或体内验证结果。"
+    }
+  }
+]
