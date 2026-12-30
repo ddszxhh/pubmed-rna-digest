@@ -1,0 +1,25 @@
+[
+  {
+    "id": "43252655",
+    "title": "MicroRNA-Processing Gene Polymorphisms and Severe Infectious Complications During Childhood Acute Lymphoblastic Leukemia Therapy.",
+    "abstract": "Severe infections remain a major cause of treatment-related morbidity in children with acute lymphoblastic leukemia (ALL). Given that microRNAs regulate immune and inflammatory responses, inherited variations in critical microRNA-processing genes may modulate the risk of infectious complications during therapy. This study aimed to investigate whether This retrospective cohort included 133 patients with ALL. Genotyping was performed on remission samples using TaqMan assays. The primary endpoint was experiencing at least one grade ≥3 infection during therapy. Genotype distributions were analyzed using Pearson χ In total, 90/133 (67.7%) of patients experienced grade ≥3 infections. High-risk (HR) therapy correlated with severe infections (31/37, 83.8% vs. 59/96, 61.5%; odds ratio (OR) 3.24, 95% confidence interval (CI) 1.23-8.51;",
+    "authors": [
+      "Kyriakidis I",
+      "Katzilakis N",
+      "Stratigaki M",
+      "Pelagiadis I",
+      "Stiakaki E"
+    ],
+    "published": "2026-12-01",
+    "journal": "Frontiers in bioscience (Scholar edition)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252655/",
+    "score": 12,
+    "summary": {
+      "title_zh": "microRNA加工基因多态性与儿童急性淋巴细胞白血病治疗期间严重感染并发症",
+      "enzyme_type": "本研究不涉及具体的RNase III或dsRNA切割核糖核酸酶（如Class I RNase III、Drosha、Dicer、Mini-III、Rnt1p、Pac1等）的酶学或结构研究；研究对象为microRNA加工通路相关基因（如Drosha/DGCR8、Dicer、Exportin-5等）的遗传多态性，属于RNA调控通路的遗传关联研究。",
+      "mechanism": "microRNA通过调控免疫和炎症反应相关基因表达影响宿主抗感染能力；microRNA加工基因（如Drosha、Dicer等）的遗传变异可能改变miRNA的生成效率或丰度，进而影响免疫炎症调控网络，从而调节儿童ALL化疗期间严重感染并发症的易感性。本研究未直接解析底物识别、切割催化或产物释放的分子机制，而是从遗传变异层面探讨miRNA加工通路对感染风险的调控作用。",
+      "engineering": "不涉及蛋白优化、突变设计、底物特异性重编程、结构域融合或可编程RNA切割等工程化改造；应用价值在于通过TaqMan基因分型检测miRNA加工基因多态性，探索其作为儿童ALL治疗期间严重感染并发症风险分层或预测标志物的潜力，属于药物基因组学/遗传标志物方向的转化应用探索。",
+      "key_results": "133例ALL患儿中90例（67.7%）发生≥3级感染；高危（HR）治疗方案与严重感染显著相关（31/37，83.8% vs. 59/96，61.5%；OR 3.24，95% CI 1.23–8.51）。研究对miRNA加工基因多态性进行了TaqMan分型并与严重感染终点进行关联分析，摘要中未给出具体基因型关联的完整结果。"
+    }
+  }
+]
