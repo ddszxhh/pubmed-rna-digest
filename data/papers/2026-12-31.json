@@ -1,0 +1,26 @@
+[
+  {
+    "id": "43258968",
+    "title": "Regulation of",
+    "abstract": "Morphological development and production of antibiotics, antitumor drugs, and other secondary metabolites by",
+    "authors": [
+      "Xu W",
+      "Feng Y",
+      "Huang J",
+      "McCreary M",
+      "Lin R",
+      "Cohen SN"
+    ],
+    "published": "2026-12-30",
+    "journal": "Genes & development",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258968/",
+    "score": 15,
+    "summary": {
+      "title_zh": "链霉菌中RNase III对形态发育及次级代谢产物合成的调控",
+      "enzyme_type": "Class I RNase III（细菌双链RNA特异性核糖核酸酶）",
+      "mechanism": "RNase III通过识别双链RNA底物并切割其磷酸二酯键，参与RNA加工与降解，进而调控链霉菌形态发育及抗生素、抗肿瘤药物等次级代谢产物的生物合成。",
+      "engineering": "未涉及蛋白优化、突变设计或可编程RNA切割等工程化改造；主要聚焦于RNase III在链霉菌发育与次级代谢调控中的天然功能。",
+      "key_results": "RNase III的缺失或调控影响链霉菌形态分化及抗生素等次级代谢产物的产量，表明其在发育与次级代谢调控网络中发挥关键作用。"
+    }
+  }
+]
